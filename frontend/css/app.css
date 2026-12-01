@@ -1,0 +1,7 @@
+/* File: frontend/css/app.css */
+body { font-family: system-ui, sans-serif; margin: 0; background: #f4f6fa; color: #18283d; }
+header { display: flex; gap: 20px; align-items: center; padding: 12px 24px; background: #14304f; color: #fff; }
+main { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 16px; padding: 20px; }
+section { background: #fff; border-radius: 8px; padding: 14px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; } td, th { border: 1px solid #e0e7ef; padding: 4px 8px; }
+.error { color: #a12626; }

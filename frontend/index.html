@@ -1,0 +1,27 @@
+<!-- File: frontend/index.html -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Demo Bank</title><link rel="stylesheet" href="css/app.css"></head>
+<body>
+<header>
+  <h1>Demo Bank</h1>
+  <label>Role <select id="role">
+    <option value="teller">Teller</option><option value="compliance_officer">Compliance Officer</option>
+    <option value="fraud_analyst">Fraud Analyst</option><option value="hr_manager">HR Manager</option>
+    <option value="merchant_relations_manager">Merchant Relations Manager</option></select></label>
+  <label>Branch <input id="branch" type="number" value="3" min="1" max="12"></label>
+</header>
+<main>
+  <section><h2>Customer</h2><input id="customer-id" value="7"><button onclick="loadCustomer()">Load</button><div id="customer"></div></section>
+  <section><h2>Accounts and cards</h2><div id="accounts"></div></section>
+  <section><h2>Transactions</h2><div id="transactions"></div></section>
+  <section><h2>Loans</h2><div id="loans"></div></section>
+  <section><h2>Fraud alerts</h2><button onclick="loadAlerts()">Open alerts</button><div id="fraud"></div></section>
+  <section><h2>Employee pay</h2><input id="employee-id" value="12"><button onclick="loadSalary()">Load</button><div id="hr"></div></section>
+  <section><h2>Merchants</h2><button onclick="loadMerchants()">List</button><div id="merchants"></div></section>
+</main>
+<script src="js/api.js"></script><script src="js/customers.js"></script><script src="js/accounts.js"></script>
+<script src="js/transactions.js"></script><script src="js/loans.js"></script><script src="js/fraud.js"></script>
+<script src="js/hr.js"></script><script src="js/merchants.js"></script>
+</body>
+</html>

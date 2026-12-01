@@ -1,0 +1,15 @@
+# Code owners (demo). Teams are fictional.
+/backend/app/config.py                    @demo-bank/security
+/backend/app/auth.py                      @demo-bank/security
+/backend/app/routes/hr.py                 @demo-bank/hr-platform
+/backend/app/services/payroll.py          @demo-bank/hr-platform
+/frontend/js/hr.js                        @demo-bank/hr-platform
+/backend/app/routes/fraud.py              @demo-bank/fraud-engineering
+/backend/app/services/fraud_rules.py      @demo-bank/fraud-engineering
+/backend/app/services/aml_screening.py    @demo-bank/fraud-engineering
+/frontend/js/fraud.js                     @demo-bank/fraud-engineering
+/backend/app/routes/loans.py              @demo-bank/lending-platform
+/backend/app/services/loan_pricing.py     @demo-bank/lending-platform
+/backend/app/routes/merchants.py          @demo-bank/merchant-platform
+/backend/app/services/merchant_pricing.py @demo-bank/merchant-platform
+*                                         @demo-bank/core-platform

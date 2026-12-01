@@ -1,0 +1,27 @@
+{
+  "GET /api/customers/7": {
+    "customer_id": 7,
+    "first_name": "Diya",
+    "last_name": "Bora",
+    "mobile_no": "7490342355",
+    "email": "diya.bora7@example.com",
+    "pan_no": "GJFPB1936Q",
+    "aadhaar_no": "616987669323"
+  },
+  "GET /api/customers/12": {
+    "customer_id": 12,
+    "first_name": "Chaitanya",
+    "last_name": "Aggarwal",
+    "mobile_no": "6980712668",
+    "email": "chaitanya.aggarwal12@example.com",
+    "pan_no": "EUTPA9156G",
+    "aadhaar_no": "929392177795"
+  },
+  "GET /api/accounts/8/transactions": [
+    {
+      "txn_id": 1001,
+      "description": "UPI/7853119858@demobank",
+      "amount": 1932.56
+    }
+  ]
+}
